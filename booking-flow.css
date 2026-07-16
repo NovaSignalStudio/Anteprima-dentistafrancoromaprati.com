@@ -1,0 +1,141 @@
+.booking-dialog{width:min(1180px,calc(100vw - 32px));max-width:none;height:min(790px,calc(100dvh - 32px));max-height:none;margin:auto;padding:0;border:0;background:transparent;color:var(--ink);overflow:visible}
+.booking-dialog::backdrop{background:rgba(3,5,7,.76);backdrop-filter:blur(7px)}
+.booking-dialog:not([open]){display:none}
+.booking-dialog[open]{display:block}
+.booking-dialog__shell{position:relative;width:100%;height:100%;border:1px solid var(--ink,#151310);background:var(--white,#fcfbf7);display:grid;grid-template-columns:minmax(310px,4fr) minmax(0,8fr);overflow:hidden;box-shadow:0 32px 90px rgba(0,0,0,.34)}
+.booking-dialog__close{position:absolute;z-index:5;top:19px;right:19px;width:48px;height:48px;padding:0;border:1px solid var(--ink,#151310);background:var(--white,#fcfbf7);display:grid;place-items:center;transition:background .18s,color .18s}
+.booking-dialog__close:hover{background:var(--ink,#151310);color:var(--white,#fcfbf7)}
+.booking-dialog__close span{font-size:25px;font-weight:300;line-height:1;transform:rotate(45deg)}
+.booking-dialog__identity{position:relative;padding:38px 36px;background:var(--blue,#1746ff);color:var(--white,#fcfbf7);display:flex;flex-direction:column;overflow:hidden}
+.booking-dialog__identity::after{content:"";position:absolute;right:-180px;bottom:-225px;width:440px;height:440px;border:1px solid rgba(255,255,255,.32);border-radius:50%;box-shadow:0 0 0 46px rgba(255,255,255,.035),0 0 0 92px rgba(255,255,255,.035);pointer-events:none}
+.booking-dialog__brand{position:relative;z-index:1;margin:0;font:500 10px/1.35 var(--mono,"IBM Plex Mono",monospace);letter-spacing:.09em}
+.booking-dialog__identity h2{position:relative;z-index:1;margin:70px 0 26px;font:540 clamp(43px,4vw,62px)/.98 var(--serif,"Fraunces",Georgia,serif);letter-spacing:-.024em}
+.booking-dialog__identity h2 span{display:block;margin-top:.08em;color:var(--white,#fcfbf7);font-size:.72em;font-style:italic;font-weight:480;-webkit-text-stroke:0}
+.booking-dialog__identity>p{position:relative;z-index:1;max-width:310px;margin:0;color:rgba(255,255,255,.82);font-size:14px;line-height:1.55}
+.booking-progress{position:relative;z-index:1;margin:auto 0 0;padding:0;border-top:1px solid rgba(255,255,255,.55);list-style:none}
+.booking-progress li{min-height:49px;border-bottom:1px solid rgba(255,255,255,.3);display:grid;grid-template-columns:31px 1fr auto;align-items:center;gap:10px;color:rgba(255,255,255,.72);font:500 9px var(--mono,"IBM Plex Mono",monospace);letter-spacing:.04em;transition:color .2s,padding .2s}
+.booking-progress li::after{content:"";width:6px;height:6px;border:1px solid currentColor;border-radius:50%}
+.booking-progress li[aria-current="step"]{padding-left:8px;color:var(--white,#fcfbf7)}
+.booking-progress li[aria-current="step"]::after{background:var(--white,#fcfbf7)}
+.booking-progress li.is-complete{color:var(--white,#fcfbf7)}
+.booking-progress li.is-complete::after{background:var(--white,#fcfbf7);border-color:var(--white,#fcfbf7)}
+.booking-dialog__workspace{min-width:0;padding:70px clamp(38px,5vw,76px) 38px;overflow:auto;overscroll-behavior:contain}
+.booking-form{height:100%;display:flex;flex-direction:column}
+.booking-step{display:flex;min-height:100%;flex-direction:column}
+.booking-step[hidden],.booking-success[hidden]{display:none}
+.booking-step__count{margin:0 0 18px;color:var(--blue,#1746ff);font:500 10px var(--mono,"IBM Plex Mono",monospace);letter-spacing:.08em}
+.booking-step h3,.booking-success h3{max-width:700px;margin:0;font:530 clamp(35px,3.8vw,52px)/1.02 var(--serif,"Fraunces",Georgia,serif);letter-spacing:-.02em}
+.booking-step__intro{max-width:640px;margin:20px 0 34px;color:#5b6266;font-size:15px;line-height:1.55}
+.booking-fieldset{min-width:0;margin:0;padding:0;border:0}
+.booking-fieldset legend{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.booking-choice-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.booking-choice{position:relative;min-height:66px}
+.booking-choice input{position:absolute;opacity:0;pointer-events:none}
+.booking-choice span{height:100%;min-height:66px;padding:14px 16px;border:1px solid #aeb4b7;background:var(--white,#fcfbf7);display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:14px;font-weight:600;line-height:1.2;transition:border-color .16s,background .16s,color .16s}
+.booking-choice span::after{content:"";flex:0 0 auto;width:12px;height:12px;border:1px solid #777e82;border-radius:50%;box-shadow:inset 0 0 0 3px var(--white,#fcfbf7)}
+.booking-choice input:checked+span{border-color:var(--blue,#1746ff);background:var(--blue,#1746ff);color:var(--white,#fcfbf7)}
+.booking-choice input:checked+span::after{border-color:var(--white,#fcfbf7);background:var(--white,#fcfbf7);box-shadow:inset 0 0 0 3px var(--blue,#1746ff)}
+.booking-choice input:focus-visible+span{outline:3px solid var(--blue,#1746ff);outline-offset:2px}
+.booking-choice--compact{min-height:52px}.booking-choice--compact span{min-height:52px;font:500 11px var(--mono,"IBM Plex Mono",monospace)}
+.booking-alert{margin:13px 0 0;padding:14px 16px;border-left:3px solid var(--blue,#1746ff);background:#eef1fc;font-size:13px;line-height:1.45}
+.booking-alert a{font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.booking-preference{display:grid;grid-template-columns:minmax(0,1fr) 1fr;gap:22px;align-items:start}
+.booking-field{display:flex;flex-direction:column;gap:8px}
+.booking-field label,.booking-group-label{font:500 10px var(--mono,"IBM Plex Mono",monospace);letter-spacing:.05em}
+.booking-field input{width:100%;height:58px;padding:0 15px;border:1px solid #8f9699;border-radius:0;background:var(--white,#fcfbf7);color:var(--ink,#151310);font:500 15px var(--display,"Inter Tight",Arial,sans-serif)}
+.booking-field input:focus{border-color:var(--blue,#1746ff);outline:2px solid var(--blue,#1746ff);outline-offset:-2px}
+.booking-field input:disabled{background:#eceeee;color:#777;cursor:not-allowed}
+.booking-field small{color:#62696d;font:400 9px/1.45 var(--mono,"IBM Plex Mono",monospace)}
+.booking-flexible{min-height:58px;margin-top:18px;padding:0 15px;border:1px solid #8f9699;display:flex;align-items:center;gap:12px;font-size:14px;font-weight:600}
+.booking-flexible input,.booking-privacy input{width:18px;height:18px;margin:0;accent-color:var(--blue,#1746ff)}
+.booking-band{margin-top:27px}
+.booking-band .booking-choice-grid{grid-template-columns:repeat(3,1fr);margin-top:10px}
+.booking-band.is-disabled{opacity:.46;pointer-events:none}
+.booking-contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.booking-contact-grid .booking-field:first-child{grid-column:1/-1}
+.booking-channel{margin-top:25px}
+.booking-channel .booking-choice-grid{margin-top:10px}
+.booking-privacy{margin-top:22px;padding:17px 0;border-top:1px solid #cfd3d5;display:grid;grid-template-columns:20px 1fr;gap:11px;align-items:start;font-size:12px;line-height:1.45}
+.booking-privacy a{text-decoration:underline;text-underline-offset:3px}
+.booking-error{min-height:16px;margin:5px 0 0;color:#b20d24;font:500 10px/1.4 var(--mono,"IBM Plex Mono",monospace)}
+.booking-error:empty{display:none}
+.booking-summary{margin:30px 0 0;border-top:1px solid var(--ink,#151310)}
+.booking-summary>div{min-height:61px;padding:12px 0;border-bottom:1px solid #cfd3d5;display:grid;grid-template-columns:135px 1fr auto;align-items:center;gap:18px}
+.booking-summary dt{color:#60686c;font:500 9px var(--mono,"IBM Plex Mono",monospace);letter-spacing:.04em}
+.booking-summary dd{min-width:0;margin:0;font-size:15px;font-weight:600;overflow-wrap:anywhere}
+.booking-summary button{padding:6px 0;border:0;border-bottom:1px solid var(--blue,#1746ff);background:transparent;color:var(--blue,#1746ff);font:500 9px var(--mono,"IBM Plex Mono",monospace)}
+.booking-preview-note{margin:20px 0 0;padding:14px 16px;background:#f0f2f2;color:#4c5357;font:400 10px/1.55 var(--mono,"IBM Plex Mono",monospace)}
+.booking-controls{margin-top:auto;padding-top:26px;display:flex;justify-content:space-between;gap:12px}
+.booking-controls button{min-height:54px;padding:0 22px;border:1px solid var(--ink,#151310);background:var(--white,#fcfbf7);font:500 10px var(--mono,"IBM Plex Mono",monospace);letter-spacing:.03em;transition:background .18s,color .18s,border-color .18s}
+.booking-controls button:hover{background:var(--ink,#151310);color:var(--white,#fcfbf7)}
+.booking-controls .booking-next,.booking-controls .booking-submit{margin-left:auto;min-width:210px;border-color:var(--blue,#1746ff);background:var(--blue,#1746ff);color:var(--white,#fcfbf7);display:flex;align-items:center;justify-content:space-between;gap:30px}
+.booking-controls .booking-next:hover,.booking-controls .booking-submit:hover{border-color:var(--ink,#151310);background:var(--ink,#151310)}
+.booking-success{min-height:100%;padding-top:45px;display:flex;flex-direction:column}
+.booking-success__mark{width:72px;height:72px;margin-bottom:38px;border:1px solid var(--blue,#1746ff);background:var(--blue,#1746ff);color:var(--white,#fcfbf7);display:grid;place-items:center;font-size:30px}
+.booking-success h3 span{color:var(--blue,#1746ff)}
+.booking-success>p{max-width:600px;margin:25px 0 0;color:#51585c;font-size:16px;line-height:1.6}
+.booking-success__actions{margin-top:auto;padding-top:30px;border-top:1px solid var(--ink,#151310);display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.booking-success__actions a{min-height:56px;padding:0 17px;border:1px solid var(--ink,#151310);display:flex;align-items:center;justify-content:space-between;font:500 10px var(--mono,"IBM Plex Mono",monospace)}
+.booking-success__actions a:first-child{border-color:var(--blue,#1746ff);background:var(--blue,#1746ff);color:var(--white,#fcfbf7)}
+.booking-live{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+body.booking-open{overflow:hidden}
+
+@media(prefers-reduced-motion:no-preference){
+  .booking-dialog[open] .booking-dialog__shell{animation:booking-shell-in .28s cubic-bezier(.22,1,.36,1) both}
+  @keyframes booking-shell-in{from{opacity:0;transform:translateY(14px) scale(.99)}to{opacity:1;transform:none}}
+}
+
+@media(max-width:900px){
+  .booking-dialog{width:100%;height:100dvh;max-height:none}
+  .booking-dialog__shell{border:0;grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr)}
+  .booking-dialog__close{position:fixed;top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));width:44px;height:44px}
+  .booking-dialog__identity{min-height:172px;padding:25px 68px 18px 20px}
+  .booking-dialog__identity::after{right:-155px;bottom:-285px}
+  .booking-dialog__identity h2{margin:30px 0 12px;font-size:37px}.booking-dialog__identity h2 span{display:inline;margin-left:7px}
+  .booking-dialog__identity>p{display:none}
+  .booking-progress{margin:20px 0 0;border:0;display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+  .booking-progress li{min-height:25px;padding-top:7px;border:0;border-top:2px solid rgba(255,255,255,.28);display:block;font-size:0}
+  .booking-progress li span:first-child{font-size:8px}.booking-progress li span:nth-child(2),.booking-progress li::after{display:none}
+  .booking-progress li[aria-current="step"]{padding-left:0;border-color:var(--white,#fcfbf7)}
+  .booking-progress li.is-complete{border-color:#07143e}
+  .booking-dialog__workspace{padding:34px 20px max(22px,env(safe-area-inset-bottom))}
+  .booking-step h3,.booking-success h3{font-size:38px}
+  .booking-step__intro{margin:16px 0 25px;font-size:14px}
+  .booking-choice-grid{grid-template-columns:1fr}.booking-choice,.booking-choice span{min-height:57px}
+  .booking-preference,.booking-contact-grid{grid-template-columns:1fr}.booking-contact-grid .booking-field:first-child{grid-column:auto}
+  .booking-band .booking-choice-grid{grid-template-columns:1fr 1fr 1fr}.booking-choice--compact span{padding-inline:9px;font-size:9px}
+  .booking-field input{font-size:16px}
+  .booking-summary>div{grid-template-columns:105px 1fr auto;gap:10px}.booking-summary dd{font-size:13px}
+  .booking-controls{position:sticky;bottom:0;margin-top:30px;padding:14px 0 max(14px,env(safe-area-inset-bottom));background:var(--white,#fcfbf7)}.booking-controls button{padding-inline:16px}.booking-controls .booking-next,.booking-controls .booking-submit{min-width:0;flex:1}
+  .booking-success{padding-top:15px}.booking-success__mark{margin-bottom:28px}.booking-success__actions{grid-template-columns:1fr}
+}
+
+@media(max-width:390px){
+  .booking-dialog__identity{min-height:157px}.booking-dialog__identity h2{font-size:33px}
+  .booking-dialog__workspace{padding-inline:14px}.booking-step h3,.booking-success h3{font-size:33px}
+  .booking-step__count{margin-bottom:13px}.booking-step__intro{margin-bottom:20px}
+  .booking-choice,.booking-choice span{min-height:53px}.booking-choice span{font-size:13px}
+  .booking-band .booking-choice-grid{grid-template-columns:1fr}.booking-summary>div{grid-template-columns:92px 1fr}.booking-summary button{grid-column:2;justify-self:start}
+}
+
+@media(max-width:900px) and (max-height:600px) and (orientation:landscape){
+  .booking-dialog__shell{grid-template-columns:minmax(210px,31vw) minmax(0,1fr);grid-template-rows:1fr}
+  .booking-dialog__identity{min-height:0;padding:18px 18px max(16px,env(safe-area-inset-bottom))}
+  .booking-dialog__identity h2{margin:20px 0 10px;font-size:31px}
+  .booking-dialog__identity h2 span{display:block;margin-left:0}
+  .booking-progress{margin:auto 0 0;border-top:1px solid rgba(255,255,255,.55);display:block}
+  .booking-progress li{min-height:34px;padding-top:0;border-top:0;border-bottom:1px solid rgba(255,255,255,.3);display:grid;grid-template-columns:25px 1fr auto;font-size:8px}
+  .booking-progress li span:first-child,.booking-progress li span:nth-child(2){font-size:8px}
+  .booking-progress li span:nth-child(2),.booking-progress li::after{display:block}
+  .booking-dialog__workspace{padding:36px max(56px,calc(env(safe-area-inset-right) + 24px)) max(14px,env(safe-area-inset-bottom)) 24px}
+  .booking-step h3,.booking-success h3{font-size:31px}
+  .booking-step__intro{margin:10px 0 15px;font-size:13px}
+  .booking-choice-grid{grid-template-columns:1fr 1fr}
+  .booking-choice,.booking-choice span{min-height:50px}
+  .booking-choice span{padding-block:10px}
+  .booking-controls{margin-top:16px}
+}
+
+@media(prefers-reduced-motion:reduce){
+  .booking-dialog *{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+}

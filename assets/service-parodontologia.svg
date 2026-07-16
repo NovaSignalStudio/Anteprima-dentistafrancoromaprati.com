@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Illustrazione clinica editoriale del parodonto e della salute gengivale">
+  <defs>
+    <linearGradient id="perio-bg" x1="112" y1="96" x2="1086" y2="808" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDFCF8"/>
+      <stop offset="1" stop-color="#EAE4D8"/>
+    </linearGradient>
+    <linearGradient id="perio-enamel" x1="563" y1="164" x2="618" y2="703" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset=".5" stop-color="#F7F3EB"/>
+      <stop offset="1" stop-color="#CFC5B4"/>
+    </linearGradient>
+    <linearGradient id="perio-gum" x1="374" y1="499" x2="806" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C4A77D"/>
+      <stop offset="1" stop-color="#9B7953"/>
+    </linearGradient>
+    <linearGradient id="perio-blue" x1="841" y1="111" x2="1078" y2="790" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#315BFF"/>
+      <stop offset="1" stop-color="#0D2FB9"/>
+    </linearGradient>
+    <filter id="perio-shadow" x="-30%" y="-20%" width="160%" height="165%">
+      <feDropShadow dx="0" dy="22" stdDeviation="27" flood-color="#151310" flood-opacity=".17"/>
+    </filter>
+    <filter id="perio-grain" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="2" seed="36"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 .05"/>
+      </feComponentTransfer>
+    </filter>
+    <pattern id="perio-bone" width="34" height="34" patternUnits="userSpaceOnUse" patternTransform="rotate(20)">
+      <rect width="34" height="34" fill="#E2D9C9"/>
+      <path d="M0 6h34M0 22h34" stroke="#C4A77D" stroke-width="4" opacity=".42"/>
+      <circle cx="8" cy="14" r="3" fill="#FCFBF7"/>
+      <circle cx="27" cy="30" r="3" fill="#FCFBF7"/>
+    </pattern>
+    <clipPath id="perio-frame">
+      <path d="M106 104H1094V796H106z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="900" fill="#151310"/>
+  <g clip-path="url(#perio-frame)">
+    <path d="M106 104H1094V796H106z" fill="url(#perio-bg)"/>
+    <path d="M850 104h244v692H850z" fill="url(#perio-blue)"/>
+    <path d="M106 104h744v76H106z" fill="#FCFBF7"/>
+    <path d="M106 180h744v616H106z" fill="url(#perio-bg)"/>
+
+    <g opacity=".15" stroke="#151310">
+      <path d="M180 180v616M254 180v616M328 180v616M402 180v616M476 180v616M550 180v616M624 180v616M698 180v616M772 180v616"/>
+      <path d="M106 254h744M106 328h744M106 402h744M106 476h744M106 550h744M106 624h744M106 698h744"/>
+    </g>
+
+    <path d="M106 604c114-70 235-105 362-106 141-2 268 42 382 132v166H106z" fill="url(#perio-bone)" stroke="#151310" stroke-width="3"/>
+    <path d="M106 531c116-52 235-75 357-70 149 6 278 59 387 160v101c-123-69-253-104-390-103-124 0-242 29-354 86z" fill="url(#perio-gum)" stroke="#151310" stroke-width="4"/>
+    <path d="M106 531c116-52 235-75 357-70 149 6 278 59 387 160" fill="none" stroke="#1746FF" stroke-width="9"/>
+    <path d="M106 545c116-52 235-75 357-70 149 6 278 59 387 160" fill="none" stroke="#FCFBF7" stroke-width="3" opacity=".7"/>
+
+    <g filter="url(#perio-shadow)">
+      <path d="M365 275c15-80 78-128 160-128 81 0 145 48 160 128 17 89-5 213-40 324-14 46-41 71-75 71-30 0-47-20-55-60l-12-63c-6-30-20-45-43-45-22 0-37 15-43 45l-12 63c-8 40-25 60-55 60-34 0-61-25-75-71-35-111-57-235-40-324z" fill="url(#perio-enamel)" stroke="#151310" stroke-width="4"/>
+      <path d="M403 247c31-48 76-72 135-72" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-width="19" opacity=".8"/>
+      <path d="M471 501c-4 73-15 147-34 223-7 30-1 51 19 64 20 13 42 12 63-5 20-17 37-45 50-85 15-46 26-97 31-153l-85-38z" fill="#F1ECE2" stroke="#151310" stroke-width="4"/>
+      <path d="M504 543c-5 62-16 122-33 179" fill="none" stroke="#C4A77D" stroke-linecap="round" stroke-width="9" opacity=".7"/>
+    </g>
+
+    <g transform="translate(756 191) rotate(11)">
+      <rect x="-16" width="32" height="427" rx="16" fill="#151310"/>
+      <rect x="-6" y="20" width="12" height="374" rx="6" fill="#C4A77D"/>
+      <path d="M0 427c0 49-16 92-49 128" fill="none" stroke="#151310" stroke-linecap="round" stroke-width="16"/>
+      <path d="M0 427c0 49-16 92-49 128" fill="none" stroke="#FCFBF7" stroke-linecap="round" stroke-width="5"/>
+      <g stroke="#FCFBF7" stroke-width="3">
+        <path d="M-16 70H16M-16 118H16M-16 166H16M-16 214H16M-16 262H16M-16 310H16M-16 358H16"/>
+      </g>
+    </g>
+    <path d="M696 592l-41 51" stroke="#1746FF" stroke-linecap="round" stroke-width="8"/>
+    <circle cx="653" cy="645" r="14" fill="#C4A77D" stroke="#151310" stroke-width="3"/>
+
+    <g transform="translate(972 286)" fill="none" stroke="#FCFBF7">
+      <circle r="78" stroke-width="2"/>
+      <circle r="50" stroke-width="2" opacity=".62"/>
+      <circle r="20" fill="#C4A77D" stroke="#151310" stroke-width="3"/>
+      <path d="M0-78V78M-78 0H78M-55-55l110 110M55-55L-55 55" stroke-width="1" opacity=".38"/>
+    </g>
+    <path d="M894 460h156" stroke="#FCFBF7" stroke-width="2"/>
+    <path d="M894 478h102" stroke="#C4A77D" stroke-width="7"/>
+    <g fill="#FCFBF7">
+      <circle cx="894" cy="460" r="6"/>
+      <circle cx="1050" cy="460" r="6"/>
+    </g>
+
+    <path d="M906 554h132v132H906z" fill="none" stroke="#FCFBF7" stroke-width="2"/>
+    <path d="M906 620h132M972 554v132" stroke="#FCFBF7" stroke-width="1" opacity=".5"/>
+    <path d="M923 655c30-54 64-80 103-80" fill="none" stroke="#C4A77D" stroke-width="7"/>
+    <circle cx="923" cy="655" r="7" fill="#FCFBF7"/>
+    <circle cx="1026" cy="575" r="7" fill="#FCFBF7"/>
+  </g>
+  <path d="M106 104H1094V796H106z" fill="none" stroke="#FCFBF7" stroke-width="3"/>
+  <path d="M106 104H1094V796H106z" filter="url(#perio-grain)" opacity=".42"/>
+</svg>

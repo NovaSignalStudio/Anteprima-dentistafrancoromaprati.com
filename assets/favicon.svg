@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Monogramma del Dott. Daniele Franco">
+  <rect width="64" height="64" rx="9" fill="#faf7f3"/>
+  <path d="M15 11v24m0-24h10c15 0 24 8 24 21s-9 21-24 21h-3" fill="none" stroke="#1d2227" stroke-width="6" stroke-linecap="square"/>
+  <path d="M31 27v28m0-28h19M31 40h15" fill="none" stroke="#31506f" stroke-width="5" stroke-linecap="square"/>
+  <path d="M14 31c1-7 6-10 11-6 3 3 6 3 9 0-2 5-2 15-5 22-2 5-5 8-7 8-3 0-4-5-5-10-1-6-4-9-3-14Z" fill="#faf7f3" stroke="#b79c76" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>

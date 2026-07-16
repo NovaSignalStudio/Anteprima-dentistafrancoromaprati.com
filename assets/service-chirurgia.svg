@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Illustrazione clinica editoriale di chirurgia orale">
+  <defs>
+    <linearGradient id="surgery-bg" x1="100" y1="104" x2="1100" y2="796" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FCFBF7"/>
+      <stop offset="1" stop-color="#E7E0D3"/>
+    </linearGradient>
+    <linearGradient id="surgery-blue" x1="885" y1="104" x2="1100" y2="796" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#315BFF"/>
+      <stop offset="1" stop-color="#0B2BB5"/>
+    </linearGradient>
+    <linearGradient id="surgery-enamel" x1="438" y1="236" x2="534" y2="690" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset=".56" stop-color="#F5F1E8"/>
+      <stop offset="1" stop-color="#D0C6B6"/>
+    </linearGradient>
+    <linearGradient id="surgery-metal" x1="779" y1="148" x2="817" y2="697" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#151310"/>
+      <stop offset=".24" stop-color="#777269"/>
+      <stop offset=".48" stop-color="#FAF6ED"/>
+      <stop offset=".72" stop-color="#777269"/>
+      <stop offset="1" stop-color="#151310"/>
+    </linearGradient>
+    <filter id="surgery-shadow" x="-30%" y="-30%" width="170%" height="180%">
+      <feDropShadow dx="0" dy="22" stdDeviation="25" flood-color="#151310" flood-opacity=".17"/>
+    </filter>
+    <filter id="surgery-grain" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency=".71" numOctaves="2" seed="41"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 .05"/>
+      </feComponentTransfer>
+    </filter>
+    <clipPath id="surgery-frame">
+      <path d="M102 104H1098V796H102z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="900" fill="#151310"/>
+  <g clip-path="url(#surgery-frame)">
+    <path d="M102 104H1098V796H102z" fill="url(#surgery-bg)"/>
+    <path d="M102 104h184v692H102z" fill="#151310"/>
+    <path d="M914 104h184v692H914z" fill="url(#surgery-blue)"/>
+
+    <g opacity=".15" stroke="#151310">
+      <path d="M286 190h628M286 276h628M286 362h628M286 448h628M286 534h628M286 620h628M286 706h628"/>
+      <path d="M372 104v692M458 104v692M544 104v692M630 104v692M716 104v692M802 104v692M888 104v692"/>
+    </g>
+    <g opacity=".3" stroke="#FCFBF7">
+      <path d="M148 104v692M194 104v692M240 104v692"/>
+      <path d="M102 208h184M102 312h184M102 416h184M102 520h184M102 624h184M102 728h184"/>
+    </g>
+
+    <circle cx="194" cy="267" r="62" fill="none" stroke="#C4A77D" stroke-width="3"/>
+    <circle cx="194" cy="267" r="37" fill="none" stroke="#FCFBF7" stroke-width="2" opacity=".7"/>
+    <path d="M194 197v140M124 267h140" stroke="#FCFBF7" stroke-width="1" opacity=".45"/>
+    <path d="M138 662c34-73 83-124 148-153" fill="none" stroke="#C4A77D" stroke-width="6"/>
+
+    <path d="M320 642c103-73 219-99 349-77 89 15 171 15 245 1v230H286V667z" fill="#C4A77D" opacity=".45"/>
+    <path d="M286 668c127-96 255-130 383-103 86 18 168 18 245 1" fill="none" stroke="#151310" stroke-width="6"/>
+    <path d="M286 684c126-90 253-121 381-95 87 18 169 17 247 0" fill="none" stroke="#1746FF" stroke-width="10"/>
+    <path d="M286 697c125-84 251-113 379-87 88 18 171 17 249-1" fill="none" stroke="#FCFBF7" stroke-width="3" opacity=".75"/>
+
+    <g filter="url(#surgery-shadow)" transform="rotate(-8 553 468)">
+      <path d="M425 317c7-91 70-147 154-147s147 56 154 147c8 104-17 224-52 339-14 43-39 67-71 67-27 0-45-19-53-58l-13-63c-7-32-22-47-44-47s-37 15-44 47l-13 63c-8 39-26 58-53 58-32 0-57-24-71-67-35-115-60-235-52-339z" fill="url(#surgery-enamel)" stroke="#151310" stroke-width="5"/>
+      <path d="M465 285c29-58 72-87 132-87" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-width="17" opacity=".8"/>
+      <path d="M421 462c42 13 86 20 132 20 53 0 104-9 153-28" fill="none" stroke="#C4A77D" stroke-width="9"/>
+      <path d="M432 467c35 9 71 14 108 15" fill="none" stroke="#1746FF" stroke-linecap="round" stroke-width="5"/>
+    </g>
+
+    <path d="M677 261c49 52 74 119 75 201" fill="none" stroke="#151310" stroke-dasharray="8 11" stroke-width="3"/>
+    <circle cx="677" cy="261" r="9" fill="#C4A77D" stroke="#151310" stroke-width="3"/>
+    <circle cx="752" cy="462" r="9" fill="#1746FF" stroke="#151310" stroke-width="3"/>
+
+    <g transform="rotate(22 803 402)" filter="url(#surgery-shadow)">
+      <path d="M760 132h84v432h-84z" fill="url(#surgery-metal)" stroke="#151310" stroke-width="4"/>
+      <path d="M775 154h13v365h-13z" fill="#FCFBF7" opacity=".45"/>
+      <path d="M760 564h84l-12 104-30 45-30-45z" fill="#C4A77D" stroke="#151310" stroke-width="4"/>
+      <path d="M802 713v48" stroke="#151310" stroke-linecap="round" stroke-width="10"/>
+      <path d="M776 224h52M776 270h52M776 316h52M776 362h52M776 408h52M776 454h52" stroke="#151310" stroke-width="3" opacity=".7"/>
+    </g>
+
+    <g transform="translate(1006 248)" fill="none" stroke="#FCFBF7">
+      <circle r="55" stroke-width="2"/>
+      <circle r="33" stroke-width="2" opacity=".65"/>
+      <circle r="8" fill="#C4A77D" stroke="#C4A77D"/>
+      <path d="M0-55V55M-55 0H55" stroke-width="1" opacity=".45"/>
+    </g>
+    <path d="M1006 326v301" stroke="#FCFBF7" stroke-width="2"/>
+    <path d="M980 374h52M980 438h52M980 502h52M980 566h52M980 627h52" stroke="#FCFBF7" stroke-width="2"/>
+    <circle cx="1006" cy="670" r="12" fill="#C4A77D" stroke="#151310" stroke-width="3"/>
+
+    <path d="M325 751h546" stroke="#151310" stroke-width="2"/>
+    <path d="M325 766h349" stroke="#C4A77D" stroke-width="6"/>
+    <circle cx="325" cy="751" r="6" fill="#151310"/>
+    <circle cx="871" cy="751" r="6" fill="#151310"/>
+  </g>
+  <path d="M102 104H1098V796H102z" fill="none" stroke="#151310" stroke-width="3"/>
+  <path d="M102 104H1098V796H102z" filter="url(#surgery-grain)" opacity=".42"/>
+</svg>

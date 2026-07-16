@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Illustrazione clinica editoriale di estetica dentale">
+  <defs>
+    <linearGradient id="aesthetic-bg" x1="102" y1="104" x2="1098" y2="796" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FCFBF7"/>
+      <stop offset="1" stop-color="#E9E2D5"/>
+    </linearGradient>
+    <linearGradient id="aesthetic-blue" x1="102" y1="104" x2="1098" y2="796" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#315BFF"/>
+      <stop offset="1" stop-color="#0B2BB5"/>
+    </linearGradient>
+    <linearGradient id="aesthetic-enamel" x1="507" y1="213" x2="612" y2="690" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset=".58" stop-color="#F6F2E9"/>
+      <stop offset="1" stop-color="#D1C8B8"/>
+    </linearGradient>
+    <linearGradient id="aesthetic-veneer" x1="619" y1="203" x2="702" y2="619" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity=".95"/>
+      <stop offset=".48" stop-color="#E9F0FF" stop-opacity=".78"/>
+      <stop offset="1" stop-color="#9CB4FF" stop-opacity=".66"/>
+    </linearGradient>
+    <filter id="aesthetic-shadow" x="-30%" y="-30%" width="170%" height="180%">
+      <feDropShadow dx="0" dy="22" stdDeviation="25" flood-color="#151310" flood-opacity=".17"/>
+    </filter>
+    <filter id="aesthetic-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="aesthetic-grain" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="2" seed="55"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 .05"/>
+      </feComponentTransfer>
+    </filter>
+    <clipPath id="aesthetic-frame">
+      <path d="M102 104H1098V796H102z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="900" fill="#1746FF"/>
+  <g clip-path="url(#aesthetic-frame)">
+    <path d="M102 104H1098V796H102z" fill="url(#aesthetic-bg)"/>
+    <path d="M102 104h996v102H102z" fill="#151310"/>
+    <path d="M102 206h180v590H102z" fill="url(#aesthetic-blue)"/>
+
+    <g opacity=".15" stroke="#151310">
+      <path d="M282 294h816M282 382h816M282 470h816M282 558h816M282 646h816M282 734h816"/>
+      <path d="M370 206v590M458 206v590M546 206v590M634 206v590M722 206v590M810 206v590M898 206v590M986 206v590"/>
+    </g>
+    <g opacity=".25" stroke="#FCFBF7">
+      <path d="M147 206v590M192 206v590M237 206v590"/>
+      <path d="M102 304h180M102 402h180M102 500h180M102 598h180M102 696h180"/>
+    </g>
+
+    <path d="M137 298c38-47 85-76 141-86" fill="none" stroke="#FCFBF7" stroke-width="3" opacity=".65"/>
+    <path d="M137 330c44-54 94-86 150-94" fill="none" stroke="#C4A77D" stroke-width="6"/>
+    <circle cx="192" cy="525" r="59" fill="none" stroke="#FCFBF7" stroke-width="2" opacity=".68"/>
+    <circle cx="192" cy="525" r="34" fill="none" stroke="#C4A77D" stroke-width="3"/>
+    <path d="M192 458v134M125 525h134" stroke="#FCFBF7" stroke-width="1" opacity=".45"/>
+
+    <path d="M321 692c137-52 280-68 429-47 117 17 233 6 348-32v183H282V709z" fill="#C4A77D" opacity=".42"/>
+    <path d="M282 710c167-72 324-94 470-65 112 23 227 12 346-32" fill="none" stroke="#151310" stroke-width="6"/>
+    <path d="M282 725c166-66 322-85 468-57 113 22 229 11 348-33" fill="none" stroke="#1746FF" stroke-width="10"/>
+    <path d="M282 738c165-60 321-77 466-49 114 22 231 10 350-34" fill="none" stroke="#FCFBF7" stroke-width="3" opacity=".76"/>
+
+    <g filter="url(#aesthetic-shadow)">
+      <path d="M392 343c7-101 78-166 175-166s168 65 175 166c8 113-20 243-59 367-15 47-42 72-78 72-30 0-50-21-59-63l-15-70c-7-35-24-52-50-52s-43 17-50 52l-15 70c-9 42-29 63-59 63-36 0-63-25-78-72-39-124-67-254-59-367z" fill="url(#aesthetic-enamel)" stroke="#151310" stroke-width="5"/>
+      <path d="M435 308c32-66 82-99 150-99" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-width="19" opacity=".82"/>
+    </g>
+
+    <path d="M612 203c76 23 128 77 154 161 24 77 19 173-16 287-14 45-35 68-63 70-18 1-34-7-47-23 16-101 18-195 7-282-10-78-22-149-35-213z" fill="url(#aesthetic-veneer)" stroke="#1746FF" stroke-width="4"/>
+    <path d="M636 231c52 27 87 72 105 136" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-width="13" opacity=".82"/>
+    <path d="M648 416c34 8 67 5 99-10" fill="none" stroke="#C4A77D" stroke-width="6"/>
+    <path d="M674 190v-61" stroke="#1746FF" stroke-width="4"/>
+    <path d="M658 148l16-18 16 18" fill="none" stroke="#1746FF" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+
+    <g transform="translate(864 291)">
+      <path d="M0 0h153v52H0z" fill="#FFFFFF" stroke="#151310" stroke-width="3"/>
+      <path d="M0 64h153v52H0z" fill="#F2ECE0" stroke="#151310" stroke-width="3"/>
+      <path d="M0 128h153v52H0z" fill="#DED3C1" stroke="#151310" stroke-width="3"/>
+      <path d="M0 192h153v52H0z" fill="#C4A77D" stroke="#151310" stroke-width="3"/>
+      <circle cx="125" cy="26" r="8" fill="#1746FF"/>
+      <circle cx="125" cy="90" r="8" fill="#1746FF" opacity=".78"/>
+      <circle cx="125" cy="154" r="8" fill="#1746FF" opacity=".56"/>
+      <circle cx="125" cy="218" r="8" fill="#1746FF" opacity=".34"/>
+    </g>
+
+    <g fill="#FCFBF7" stroke="#C4A77D" stroke-width="2" filter="url(#aesthetic-glow)">
+      <path d="M802 235l8 19 19 8-19 8-8 19-8-19-19-8 19-8z"/>
+      <path d="M1050 551l6 14 14 6-14 6-6 14-6-14-14-6 14-6z"/>
+    </g>
+
+    <path d="M327 754h704" stroke="#151310" stroke-width="2"/>
+    <path d="M327 769h444" stroke="#C4A77D" stroke-width="6"/>
+    <circle cx="327" cy="754" r="6" fill="#151310"/>
+    <circle cx="1031" cy="754" r="6" fill="#151310"/>
+  </g>
+  <path d="M102 104H1098V796H102z" fill="none" stroke="#151310" stroke-width="3"/>
+  <path d="M102 104H1098V796H102z" filter="url(#aesthetic-grain)" opacity=".42"/>
+</svg>

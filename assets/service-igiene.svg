@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Illustrazione clinica editoriale di una seduta di igiene orale professionale">
+  <defs>
+    <linearGradient id="hygiene-bg" x1="100" y1="116" x2="1080" y2="790" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FCFBF7"/>
+      <stop offset="1" stop-color="#EAE4D8"/>
+    </linearGradient>
+    <linearGradient id="hygiene-enamel" x1="497" y1="265" x2="555" y2="707" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset=".55" stop-color="#F6F2E9"/>
+      <stop offset="1" stop-color="#D2C9BA"/>
+    </linearGradient>
+    <linearGradient id="hygiene-metal" x1="231" y1="193" x2="763" y2="588" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#151310"/>
+      <stop offset=".25" stop-color="#777269"/>
+      <stop offset=".48" stop-color="#F6F2E9"/>
+      <stop offset=".68" stop-color="#777269"/>
+      <stop offset="1" stop-color="#151310"/>
+    </linearGradient>
+    <linearGradient id="hygiene-water" x1="401" y1="360" x2="822" y2="633" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8DA7FF"/>
+      <stop offset="1" stop-color="#1746FF"/>
+    </linearGradient>
+    <filter id="hygiene-shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#151310" flood-opacity=".16"/>
+    </filter>
+    <filter id="hygiene-grain" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="2" seed="27" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 .05"/>
+      </feComponentTransfer>
+    </filter>
+    <clipPath id="hygiene-frame">
+      <path d="M100 104H1100V796H100z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="900" fill="#1746FF"/>
+  <g clip-path="url(#hygiene-frame)">
+    <path d="M100 104H1100V796H100z" fill="url(#hygiene-bg)"/>
+    <path d="M100 104h1000v104H100z" fill="#151310"/>
+    <path d="M934 208h166v588H934z" fill="#1746FF"/>
+
+    <g opacity=".15" stroke="#151310">
+      <path d="M174 208v588M248 208v588M322 208v588M396 208v588M470 208v588M544 208v588M618 208v588M692 208v588M766 208v588M840 208v588"/>
+      <path d="M100 282h834M100 356h834M100 430h834M100 504h834M100 578h834M100 652h834M100 726h834"/>
+    </g>
+    <g stroke="#FCFBF7" opacity=".42">
+      <path d="M100 156h1000"/>
+      <circle cx="160" cy="156" r="18" fill="none" stroke-width="2"/>
+      <circle cx="1040" cy="156" r="18" fill="none" stroke-width="2"/>
+      <path d="M178 156h844" stroke-dasharray="6 12"/>
+    </g>
+
+    <path d="M234 494c76-103 178-162 304-174 132-13 260 28 376 123v353H186c-5-113 11-214 48-302z" fill="#C4A77D" opacity=".2"/>
+    <path d="M194 676c152-72 322-106 511-102 84 2 160 14 229 36v186H194z" fill="#C4A77D" opacity=".56" stroke="#151310" stroke-width="3"/>
+    <path d="M194 676c152-72 322-106 511-102 84 2 160 14 229 36" fill="none" stroke="#151310" stroke-width="6"/>
+
+    <g filter="url(#hygiene-shadow)">
+      <path d="M349 390c8-66 58-110 126-110 67 0 118 44 126 110 10 78-10 176-38 268-12 40-35 62-64 62-26 0-41-17-48-52l-10-54c-5-26-17-39-37-39s-32 13-37 39l-10 54c-7 35-23 52-48 52-29 0-52-22-64-62-28-92-48-190-38-268z" fill="url(#hygiene-enamel)" stroke="#151310" stroke-width="4"/>
+      <path d="M600 384c10-72 63-120 136-120s126 48 136 120c11 85-11 192-41 292-13 43-38 67-70 67-28 0-45-19-52-57l-11-58c-5-28-19-43-40-43s-35 15-40 43l-11 58c-7 38-24 57-52 57-32 0-57-24-70-67-30-100-52-207-41-292z" fill="url(#hygiene-enamel)" stroke="#151310" stroke-width="4"/>
+      <path d="M382 365c26-35 61-53 105-53" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-width="15" opacity=".8"/>
+      <path d="M638 350c30-38 69-56 117-56" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-width="16" opacity=".8"/>
+    </g>
+
+    <path d="M196 674c128-29 250-37 367-24" fill="none" stroke="#1746FF" stroke-width="12" opacity=".9"/>
+    <path d="M194 687c128-29 250-37 367-24" fill="none" stroke="#FCFBF7" stroke-width="4" opacity=".75"/>
+
+    <g transform="rotate(31 387 381)">
+      <path d="M100 328h409c25 0 45 20 45 45s-20 45-45 45H100z" fill="url(#hygiene-metal)" stroke="#151310" stroke-width="4"/>
+      <path d="M100 348h354" stroke="#FCFBF7" stroke-width="5" opacity=".5"/>
+      <path d="M509 345c64 4 112 26 143 65 14 17 16 39 6 65l-30 74" fill="none" stroke="#151310" stroke-linecap="round" stroke-width="24"/>
+      <path d="M509 345c64 4 112 26 143 65 14 17 16 39 6 65l-30 74" fill="none" stroke="#C4A77D" stroke-linecap="round" stroke-width="10"/>
+      <path d="M630 548l-24 57" stroke="#151310" stroke-linecap="round" stroke-width="8"/>
+    </g>
+
+    <g fill="url(#hygiene-water)" stroke="#151310" stroke-width="2">
+      <path d="M571 531c16 20 22 36 19 49-4 16-18 25-33 21-15-4-23-19-19-34 3-13 14-25 33-36z"/>
+      <path d="M611 558c12 15 16 27 13 37-3 12-14 19-26 16-11-3-17-15-14-26 3-10 12-19 27-27z"/>
+      <path d="M538 565c10 13 14 23 11 31-3 10-12 16-22 13-10-2-15-12-12-22 2-8 10-15 23-22z"/>
+    </g>
+
+    <g transform="translate(1017 373)" fill="none" stroke="#FCFBF7">
+      <circle r="58" stroke-width="2"/>
+      <circle r="35" stroke-width="2" opacity=".65"/>
+      <circle r="9" fill="#C4A77D" stroke="#C4A77D"/>
+      <path d="M0-58V58M-58 0H58" stroke-width="1" opacity=".45"/>
+    </g>
+    <path d="M1017 453v226" stroke="#FCFBF7" stroke-width="2"/>
+    <path d="M991 500h52M991 556h52M991 612h52M991 668h52" stroke="#FCFBF7" stroke-width="2"/>
+    <circle cx="1017" cy="700" r="12" fill="#C4A77D" stroke="#151310" stroke-width="3"/>
+  </g>
+  <path d="M100 104H1100V796H100z" fill="none" stroke="#151310" stroke-width="3"/>
+  <path d="M100 104H1100V796H100z" filter="url(#hygiene-grain)" opacity=".45"/>
+</svg>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Illustrazione clinica editoriale di un impianto dentale">
+  <defs>
+    <linearGradient id="implant-bg" x1="122" y1="110" x2="1088" y2="796" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FCFBF7"/>
+      <stop offset="1" stop-color="#E9E2D5"/>
+    </linearGradient>
+    <linearGradient id="implant-blue" x1="900" y1="126" x2="1026" y2="784" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#315BFF"/>
+      <stop offset="1" stop-color="#0C2DBB"/>
+    </linearGradient>
+    <linearGradient id="implant-enamel" x1="536" y1="178" x2="612" y2="454" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset=".58" stop-color="#F5F1E8"/>
+      <stop offset="1" stop-color="#D7CEBF"/>
+    </linearGradient>
+    <linearGradient id="implant-metal" x1="488" y1="366" x2="700" y2="716" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#171614"/>
+      <stop offset=".22" stop-color="#77736C"/>
+      <stop offset=".46" stop-color="#F6F2E9"/>
+      <stop offset=".7" stop-color="#77736C"/>
+      <stop offset="1" stop-color="#171614"/>
+    </linearGradient>
+    <filter id="implant-shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="22" stdDeviation="25" flood-color="#151310" flood-opacity=".17"/>
+    </filter>
+    <filter id="implant-grain" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="2" seed="13"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 .05"/>
+      </feComponentTransfer>
+    </filter>
+    <clipPath id="implant-frame">
+      <path d="M102 104H1098V796H102z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="900" fill="#151310"/>
+  <g clip-path="url(#implant-frame)">
+    <path d="M102 104H1098V796H102z" fill="url(#implant-bg)"/>
+    <path d="M102 104h216v692H102z" fill="#151310"/>
+    <path d="M936 104h162v692H936z" fill="url(#implant-blue)"/>
+
+    <g opacity=".14" stroke="#151310">
+      <path d="M318 190h618M318 276h618M318 362h618M318 448h618M318 534h618M318 620h618M318 706h618"/>
+      <path d="M404 104v692M490 104v692M576 104v692M662 104v692M748 104v692M834 104v692M920 104v692"/>
+    </g>
+    <g opacity=".3" stroke="#FCFBF7">
+      <path d="M150 104v692M198 104v692M246 104v692"/>
+      <path d="M102 200h216M102 296h216M102 392h216M102 488h216M102 584h216M102 680h216"/>
+    </g>
+
+    <circle cx="210" cy="252" r="70" fill="none" stroke="#C4A77D" stroke-width="3"/>
+    <circle cx="210" cy="252" r="42" fill="none" stroke="#FCFBF7" stroke-width="2" opacity=".72"/>
+    <path d="M210 174v156M132 252h156" stroke="#FCFBF7" stroke-width="1" opacity=".45"/>
+    <path d="M157 650c38-71 91-123 158-157" fill="none" stroke="#C4A77D" stroke-width="6"/>
+    <path d="M150 682c46-80 103-136 168-168" fill="none" stroke="#FCFBF7" stroke-width="2" opacity=".55"/>
+
+    <path d="M362 613c92-62 184-84 276-68 90 16 185 60 298 37v214H318V653z" fill="#C4A77D" opacity=".42"/>
+    <path d="M318 652c121-84 237-116 347-96 94 17 178 54 271 26" fill="none" stroke="#151310" stroke-width="6"/>
+    <path d="M318 668c120-80 235-110 345-91 93 17 179 50 273 22" fill="none" stroke="#1746FF" stroke-width="10" opacity=".9"/>
+    <path d="M318 680c119-76 234-104 343-85 92 16 179 46 275 18" fill="none" stroke="#FCFBF7" stroke-width="3" opacity=".75"/>
+
+    <g filter="url(#implant-shadow)">
+      <path d="M492 205c11-66 57-105 116-105s105 39 116 105c10 61-9 141-34 209-13 34-34 52-58 52-22 0-36-15-43-44l-10-41c-5-22-15-32-30-32s-25 10-30 32l-10 41c-7 29-21 44-43 44-24 0-45-18-58-52-25-68-44-148-34-209z" fill="url(#implant-enamel)" stroke="#151310" stroke-width="4"/>
+      <path d="M521 190c20-40 54-60 101-60" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-width="14" opacity=".8"/>
+
+      <path d="M548 447h120v61c0 20-16 36-36 36h-48c-20 0-36-16-36-36z" fill="#C4A77D" stroke="#151310" stroke-width="4"/>
+      <path d="M563 468h90" stroke="#FCFBF7" stroke-width="5" opacity=".64"/>
+
+      <path d="M548 529h120l-14 191-46 37-46-37z" fill="url(#implant-metal)" stroke="#151310" stroke-width="4"/>
+      <path d="M556 557h104M554 584h104M552 611h104M550 638h104M548 665h104M546 692h106" stroke="#151310" stroke-width="7"/>
+      <path d="M570 542l-10 169 48 31" fill="none" stroke="#FFFFFF" stroke-width="5" opacity=".48"/>
+    </g>
+
+    <path d="M608 466v63" stroke="#1746FF" stroke-width="5"/>
+    <path d="M592 504l16 18 16-18" fill="none" stroke="#1746FF" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+
+    <g transform="translate(1017 224)" fill="none" stroke="#FCFBF7">
+      <circle r="57" stroke-width="2"/>
+      <circle r="35" stroke-width="2" opacity=".65"/>
+      <circle r="9" fill="#C4A77D" stroke="#C4A77D"/>
+      <path d="M0-57V57M-57 0H57" stroke-width="1" opacity=".45"/>
+    </g>
+    <path d="M1017 304v316" stroke="#FCFBF7" stroke-width="2"/>
+    <path d="M989 352h56M989 420h56M989 488h56M989 556h56M989 620h56" stroke="#FCFBF7" stroke-width="2"/>
+    <circle cx="1017" cy="660" r="13" fill="#C4A77D" stroke="#151310" stroke-width="3"/>
+
+    <path d="M364 746h520" stroke="#151310" stroke-width="2"/>
+    <path d="M364 762h344" stroke="#C4A77D" stroke-width="6"/>
+    <circle cx="364" cy="746" r="6" fill="#151310"/>
+    <circle cx="884" cy="746" r="6" fill="#151310"/>
+  </g>
+  <path d="M102 104H1098V796H102z" fill="none" stroke="#151310" stroke-width="3"/>
+  <path d="M102 104H1098V796H102z" filter="url(#implant-grain)" opacity=".42"/>
+</svg>
