@@ -1356,7 +1356,8 @@ body[data-page="doctor"] .footer__brand span{
     gap:14px;
   }
   .career-index dt{
-    font-size:25px;
+    font-size:21px;
+    white-space:nowrap;
   }
   .career-index strong{
     font-size:16px;
@@ -1403,7 +1404,8 @@ body[data-page="doctor"] .footer__brand span{
     font-size:28px;
   }
   .doctor-statement__chapters p{
-    font-size:13.5px;
+    font-size:14.5px;
+    line-height:1.65;
   }
   .doctor-feature__media{
     min-height:510px;
@@ -1941,7 +1943,7 @@ body[data-nav="services"] .footer__brand span{
 @media(max-width:900px){
   .service-page--b .detail-digital,
   .service-page--c .detail-digital{
-    grid-template-columns:1fr;
+    grid-template-columns:minmax(0,1fr);
   }
 
   .service-page--b .detail-digital__copy{

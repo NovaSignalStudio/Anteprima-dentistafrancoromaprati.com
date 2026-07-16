@@ -4,12 +4,24 @@ const mobileMenu = document.querySelector('.mobile-menu');
 const main = document.querySelector('main');
 const footer = document.querySelector('.site-footer');
 const mobileActions = document.querySelector('.mobile-actions');
+const root = document.documentElement;
 let focusBeforeMenu = null;
 
 function setMenu(open, restoreFocus = false) {
+  if (!open && mobileMenu?.contains(document.activeElement)) {
+    const target = restoreFocus && focusBeforeMenu instanceof HTMLElement
+      ? focusBeforeMenu
+      : window.innerWidth > 900
+        ? document.querySelector('.brand')
+        : menuToggle;
+    target?.focus({ preventScroll: true });
+  }
+
   body.classList.toggle('menu-open', open);
+  root.classList.toggle('menu-open', open);
   menuToggle?.setAttribute('aria-expanded', String(open));
   menuToggle?.setAttribute('aria-label', open ? 'Chiudi il menu' : 'Apri il menu');
+  if (mobileMenu) mobileMenu.inert = !open;
   mobileMenu?.setAttribute('aria-hidden', String(!open));
   [main, footer, mobileActions].forEach(element => {
     if (element) element.inert = open;
@@ -17,11 +29,16 @@ function setMenu(open, restoreFocus = false) {
 
   if (open) {
     focusBeforeMenu = document.activeElement;
-    mobileMenu?.querySelector('a')?.focus();
-  } else if (restoreFocus && focusBeforeMenu instanceof HTMLElement) {
+    if (mobileMenu) mobileMenu.scrollTop = 0;
+    window.setTimeout(() => {
+      mobileMenu?.querySelector('.mobile-menu__links a')?.focus({ preventScroll: true });
+    }, 0);
+  } else if (restoreFocus && focusBeforeMenu instanceof HTMLElement && document.activeElement !== focusBeforeMenu) {
     focusBeforeMenu.focus();
   }
 }
+
+if (mobileMenu) mobileMenu.inert = true;
 
 menuToggle?.addEventListener('click', () => {
   const open = body.classList.contains('menu-open');
@@ -50,6 +67,9 @@ document.addEventListener('keydown', event => {
 window.addEventListener('resize', () => {
   if (window.innerWidth > 900 && body.classList.contains('menu-open')) setMenu(false);
 }, { passive: true });
+window.addEventListener('pageshow', () => {
+  if (body.classList.contains('menu-open') || root.classList.contains('menu-open')) setMenu(false);
+});
 
 const careRows = document.querySelectorAll('.care-row[data-title]');
 const careCode = document.getElementById('careCode');

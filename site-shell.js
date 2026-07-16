@@ -19,12 +19,20 @@
       <button class="header-book" type="button" data-booking-open>RICHIEDI UNA VISITA <span aria-hidden="true">↗</span></button>
       <button class="menu-toggle" type="button" aria-label="Apri il menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button>
       <nav class="mobile-menu" id="mobileMenu" aria-label="Navigazione mobile" aria-hidden="true">
-        <a href="index.html">Home <span>01</span></a>
-        <a href="chi-siamo.html">Il medico <span>02</span></a>
-        <a href="servizi.html">Visite e cure <span>03</span></a>
-        <a href="index.html#studio">Studio <span>04</span></a>
-        <a href="#prenota" data-booking-open>Richiedi visita <span>05</span></a>
-        <a class="mobile-menu__book" href="#prenota" data-booking-open>RICHIEDI UNA VISITA ↗</a>
+        <div class="mobile-menu__intro">
+          <span>NAVIGAZIONE / STUDIO</span>
+          <small>VIA DARDANELLI 46 · ROMA PRATI</small>
+        </div>
+        <div class="mobile-menu__links">
+          <a href="index.html"${active('home')}><strong>Home</strong><span>01</span></a>
+          <a href="chi-siamo.html"${active('doctor')}><strong>Il medico</strong><span>02</span></a>
+          <a href="servizi.html"${active('services')}><strong>Visite e cure</strong><span>03</span></a>
+          <a href="index.html#studio"><strong>Studio</strong><span>04</span></a>
+        </div>
+        <div class="mobile-menu__actions">
+          <a class="mobile-menu__phone" href="tel:+390633336602"><span>CHIAMA LO STUDIO</span><strong>06 333 6602</strong></a>
+          <a class="mobile-menu__book" href="#prenota" data-booking-open><span>RICHIEDI UNA VISITA</span><i aria-hidden="true">↗</i></a>
+        </div>
       </nav>
       <span class="scroll-progress" aria-hidden="true"></span>
     </header>`;

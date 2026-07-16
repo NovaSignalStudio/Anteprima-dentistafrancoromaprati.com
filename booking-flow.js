@@ -261,7 +261,9 @@
   }
 
   function openDialog(trigger) {
-    activeTrigger = trigger;
+    activeTrigger = trigger.closest('.mobile-menu')
+      ? document.querySelector('.menu-toggle')
+      : trigger;
     if (completed) resetFlow();
     document.body.classList.add('booking-open');
     if (typeof dialog.showModal === 'function') dialog.showModal();
